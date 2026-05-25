@@ -191,5 +191,6 @@ def mostrar():
     print("")
     print("Total Stock              "+str(stock))
     print("")
+    print("Presione 1 para volver al menu principal")
     salir()
 principal()
